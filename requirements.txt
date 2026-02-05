@@ -105,7 +105,7 @@ pooch==1.8.2
 preshed==3.0.10
 profanityfilter==2.1.0
 propcache==0.3.2
-protobuf==6.32.1
+protobuf==6.33.5
 PyAudio==0.2.14
 pycparser==2.23
 pydantic==2.11.9
